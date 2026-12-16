@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-**법무팀 사건 관리 시스템** (Legal Team Case Management System) — a single-file HTML SaaS dashboard for SK Chemical's legal department. The entire application lives in `index.html` (~5000 lines). `SETUP.md` documents SharePoint/Power Automate integration steps.
+**법무팀 사건 관리 시스템** (Legal Team Case Management System) — a single-file HTML SaaS dashboard for an in-house legal department. The entire application lives in `index.html` (~5000 lines). `SETUP.md` documents SharePoint/Power Automate integration steps.
 
 No build step, no bundler, no package.json. Open `index.html` directly in a browser to run.
 
